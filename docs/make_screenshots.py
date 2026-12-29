@@ -344,7 +344,13 @@ def main() -> int:
             wait(app, 1)
             grab(dialog, name)
         dialog._show_settings_section(5)
-        for language, name in (("English", "help-en.png"), ("한국어", "help-ko.png")):
+        for language, name in (
+            ("English", "help-en.png"),
+            ("한국어", "help-ko.png"),
+            ("日本語", "help-ja.png"),
+            ("Español", "help-es.png"),
+            ("中文", "help-zh.png"),
+        ):
             dialog.var_help_language.set(language)
             dialog._refresh_help_text()
             wait(app, 1)

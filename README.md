@@ -2,9 +2,11 @@
 
 # RCM (Ray Cluster Manager)
 
+**English** · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md)
+
 **All your Windows PCs in one small window: how hot, how busy, how full, and one click to Remote Desktop.**
 
-[Download](https://github.com/Synaphi/rcm/releases/latest) · [Install](#install) · [How to read the window](#how-to-read-the-window) · [Is it safe?](#is-it-safe) · [한국어](README.ko.md)
+[Download](https://github.com/Synaphi/rcm/releases/latest) · [Install](#install) · [How to read the window](#how-to-read-the-window) · [Is it safe?](#is-it-safe)
 
 *Every name, address and reading in the pictures is made up.*
 

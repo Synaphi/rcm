@@ -2,9 +2,11 @@
 
 # RCM (Ray Cluster Manager)
 
+[English](README.md) · **한국어** · [日本語](README.ja.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md)
+
 **내 Windows PC들이 얼마나 뜨겁고, 바쁘고, 찼는지 작은 창 하나에서 보고, 클릭 한 번으로 원격 접속합니다.**
 
-[다운로드](https://github.com/Synaphi/rcm/releases/latest) · [설치](#설치) · [화면 읽는 법](#화면-읽는-법) · [안전한가요?](#안전한가요) · [English](README.md)
+[다운로드](https://github.com/Synaphi/rcm/releases/latest) · [설치](#설치) · [화면 읽는 법](#화면-읽는-법) · [안전한가요?](#안전한가요)
 
 *그림에 나오는 PC 이름, 주소, 수치는 모두 지어낸 것입니다.*
 
@@ -94,7 +96,7 @@ C: 드라이브에 설치된 64비트 Windows 10(1809) 이상과 관리자 계�
 Windows가 CPU 센서를 관리자에게만 열어 주기 때문에 RCM은 관리자 권한으로 실행됩니다. 그래서 무엇을 하는지 알고 쓰시는 것이 좋습니다.
 
 - 이 PC와 Tailscale이 쓰는 주소 대역에만 응답합니다. 와이파이나 인터넷 등 다른 곳에서 온 연결은 방화벽이 꺼져 있어도 내용을 읽기 전에 끊습니다. 드문 예외 하나는 SECURITY.md에 적었습니다.
-- 내 Tailscale 네트워크의 다른 기기는 수치, PC 이름, 경고를 **볼 수** 있습니다. 설치나 스크립트 실행처럼 무언가를 바꾸는 요청은 요청하는 쪽의 주소를 `controller_ips`에 직접 넣지 않는 한 거절합니다. 이 목록은 처음에 비어 있고, 같은 PC의 다른 프로그램이 보낸 요청도 거절합니다.
+- 내 Tailscale 네트워크의 다른 기기는 수치, PC 이름, 경고를 **볼 수** 있습니다. 항목 설치나 등록된 스크립트 실행처럼 무언가를 바꾸는 요청은 요청하는 쪽의 주소를 `controller_ips`에 직접 넣지 않는 한 거절합니다. 이 목록은 처음에 비어 있고, 같은 PC의 다른 프로그램이 보낸 요청도 거절합니다.
 - 비밀번호를 묻거나 저장하거나 보내지 않습니다. 회원 가입, 사용 정보 수집, 자동 업데이트가 없습니다.
 - 포트 8866을 인터넷에 열지 마세요.
 
@@ -118,7 +120,7 @@ Windows가 CPU 센서를 관리자에게만 열어 주기 때문에 RCM은 관�
 
 ## 직접 빌드하기
 
-64비트 Python 3.12가 필요합니다. 아래 스크립트는 소스를 시험하고, EXE를 만들고, 임시 환경에서 실행해 본 뒤 `release\RCM-Setup-<버전>.zip`을 만듭니다. RCM을 설치하지는 않습니다. 빌드에 필요한 파일은 이 폴더 안의 `.venv`와 `build`에만 받습니다.
+64비트 Python 3.12가 필요합니다. 아래 스크립트는 소스를 시험하고, EXE를 만들고, 임시 프로필로 실행해 본 뒤 `release\RCM-Setup-<버전>.zip`을 만듭니다. RCM을 설치하지는 않습니다. 빌드에 필요한 파일은 이 폴더 안의 `.venv`와 `build`에만 받습니다.
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\build.ps1

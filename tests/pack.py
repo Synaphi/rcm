@@ -12,6 +12,9 @@ from release_info import DISPLAY_VERSION  # noqa: E402
 DOCS = (
     "README.md",
     "README.ko.md",
+    "README.ja.md",
+    "README.es.md",
+    "README.zh-CN.md",
     "AI_GUIDE.md",
     "AGENTS.md",
     "CLAUDE.md",
