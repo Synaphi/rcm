@@ -6,7 +6,7 @@
 
 **All your Windows PCs in one small window: how hot, how busy, how full, and one click to Remote Desktop.**
 
-[Download](https://github.com/Synaphi/rcm/releases/latest) · [Install](#install) · [How to read the window](#how-to-read-the-window) · [Is it safe?](#is-it-safe)
+[Download](https://github.com/Synaphi/rcm/releases/latest) · [Install](#install) · [Let your AI set it up](#let-your-ai-set-it-up) · [How to read the window](#how-to-read-the-window) · [Is it safe?](#is-it-safe)
 
 *Every name, address and reading in the pictures is made up.*
 
@@ -17,6 +17,7 @@ If you own a desktop, a laptop and a box under the TV, you probably walk over or
 - **Remote Desktop in one click.** Select a PC, press **RDP**. Windows itself asks for the password.
 - **It tells you.** Desktop notifications when a CPU gets too hot, drive C: fills up or a PC's RCM stops answering.
 - **Useful with one PC too.** Without Tailscale it simply shows this PC.
+- **Made for AI assistants.** A guide written for them is included, so the AI on your PC can do the setup for you.
 
 The name is history. Early versions managed a Ray compute cluster. This one does not run Ray.
 
@@ -91,6 +92,23 @@ The program is **not code-signed**, so SmartScreen may show "Windows protected y
 
 PCs with Smart App Control turned on cannot run RCM.
 
+## Let your AI set it up
+
+**This is the recommended way.** Every PC is different, and RCM was built with AI assistants in mind. It comes with [AI_GUIDE.md](AI_GUIDE.md), which lists every setting, the read-only checks, the HTTP API and the rules an AI has to follow. You do not need to learn the settings yourself.
+
+1. Install RCM as above.
+2. Open an AI assistant that can work on your PC, such as Claude Code or Codex. A chat website cannot do this, because it cannot see your PC.
+3. Paste this:
+
+```text
+Read "C:\Program Files\RayClusterManager\AI_GUIDE.md" and set up RCM for this PC.
+Look first and change nothing. Then tell me what you suggest, and ask me before each change.
+```
+
+For example, it can find out why a temperature is missing, fit the warning limits to your hardware, give your PCs clear names, prepare Remote Desktop accounts, and add your own programs to the Setup tab.
+
+The guide tells the AI to get your yes before it installs, restarts or removes anything, and never to ask for a password. Still, read what it suggests before you agree.
+
 ## Is it safe?
 
 RCM runs as administrator, because Windows gives CPU sensors only to administrators. So please know what it does:
@@ -113,10 +131,6 @@ Details and limits are in [SECURITY.md](SECURITY.md).
 | The window is gone | Closing it keeps RCM running. Double-click the icon in the notification area. Right-click it to quit |
 
 Settings and the log are in `%APPDATA%\RayClusterManager`. Not tested so far: Windows 10, PCs with AMD or Intel graphics cards, PCs under company policies.
-
-## Let your AI set it up
-
-[AI_GUIDE.md](AI_GUIDE.md) is written for coding assistants such as Claude Code or Codex. It lists every setting, the read-only checks, the HTTP API and the rules to follow. Open the extracted folder in your assistant and say: *"Read AI_GUIDE.md and fit RCM to this PC."*
 
 ## Build it yourself
 

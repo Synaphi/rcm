@@ -6,7 +6,7 @@
 
 **Todos tus PC con Windows en una ventana pequeña: temperatura, carga, ocupación del disco y Escritorio remoto con un clic.**
 
-[Descargar](https://github.com/Synaphi/rcm/releases/latest) · [Instalar](#instalar) · [Cómo leer la ventana](#cómo-leer-la-ventana) · [¿Es seguro?](#es-seguro)
+[Descargar](https://github.com/Synaphi/rcm/releases/latest) · [Instalar](#instalar) · [Deja que tu IA lo configure](#deja-que-tu-ia-lo-configure) · [Cómo leer la ventana](#cómo-leer-la-ventana) · [¿Es seguro?](#es-seguro)
 
 *Todos los nombres, direcciones y valores de las imágenes son inventados.*
 
@@ -17,6 +17,7 @@ Si tienes un PC de sobremesa, un portátil y otro equipo en el salón, seguramen
 - **Escritorio remoto con un clic.** Selecciona un PC y pulsa **RDP**. La contraseña la pide el propio Windows.
 - **Te avisa.** Muestra una notificación cuando una CPU se calienta demasiado, la unidad C: se llena o el RCM de un PC deja de responder.
 - **También sirve con un solo PC.** Sin Tailscale muestra únicamente este equipo.
+- **Pensado para asistentes de IA.** Incluye una guía escrita para ellos, así que la IA de tu PC puede encargarse de la configuración.
 
 El nombre es una herencia. Las primeras versiones gestionaban un clúster de cálculo Ray. Esta no ejecuta Ray.
 
@@ -91,6 +92,23 @@ El programa **no tiene firma de código**, así que SmartScreen puede mostrar «
 
 Los PC con Control inteligente de aplicaciones activado no pueden ejecutar RCM.
 
+## Deja que tu IA lo configure
+
+**Es la forma recomendada.** Cada PC es distinto, y RCM se hizo pensando en los asistentes de IA. Incluye [AI_GUIDE.md](AI_GUIDE.md) (en inglés), con todos los ajustes, las comprobaciones de solo lectura, la API HTTP y las reglas que debe seguir una IA. No hace falta que aprendas los ajustes por tu cuenta.
+
+1. Instala RCM como se explica arriba.
+2. Abre un asistente de IA que pueda trabajar en tu PC, como Claude Code o Codex. Un chat en una página web no sirve, porque no puede ver tu PC.
+3. Pega este texto:
+
+```text
+Lee "C:\Program Files\RayClusterManager\AI_GUIDE.md" y configura RCM para este PC.
+Primero mira sin cambiar nada. Después dime qué propones y pregúntame antes de cada cambio.
+```
+
+Por ejemplo, puede averiguar por qué falta una temperatura, ajustar los límites de aviso a tu equipo, poner nombres claros a tus PC, preparar las cuentas de Escritorio remoto y añadir tus propios programas a la pestaña Setup.
+
+La guía indica a la IA que pida tu permiso antes de instalar, reiniciar o quitar nada, y que nunca pida una contraseña. Aun así, lee lo que propone antes de aceptar.
+
 ## ¿Es seguro?
 
 RCM se ejecuta como administrador, porque Windows solo da acceso a los sensores de la CPU a los administradores. Por eso conviene saber qué hace:
@@ -113,10 +131,6 @@ Los detalles y los límites están en [SECURITY.md](SECURITY.md) (en inglés).
 | La ventana ha desaparecido | Al cerrarla, RCM sigue en marcha. Haz doble clic en su icono del área de notificación para abrirla, o clic derecho para salir |
 
 Los ajustes y el registro están en `%APPDATA%\RayClusterManager`. Aún sin probar: Windows 10, equipos con tarjetas gráficas AMD o Intel y equipos con directivas de empresa.
-
-## Deja que tu IA lo configure
-
-[AI_GUIDE.md](AI_GUIDE.md) (en inglés) está escrito para asistentes como Claude Code o Codex. Reúne todos los ajustes, las comprobaciones de solo lectura, la API HTTP y las reglas que deben seguir. Abre la carpeta extraída en tu asistente y dile: *«Lee AI_GUIDE.md y adapta RCM a este PC».*
 
 ## Compilarlo tú mismo
 
