@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "apps": [
+    {
+      "id": "rcm-autostart",
+      "label": "RCM autostart",
+      "check": {
+        "type": "task",
+        "name": "RCM sign-in"
+      },
+      "install": {
+        "type": "builtin",
+        "action": "register-autostart"
+      }
+    },
+    {
+      "id": "pawnio",
+      "label": "PawnIO (CPU temp)",
+      "check": {
+        "type": "service",
+        "name": "PawnIO"
+      },
+      "install": {
+        "type": "winget",
+        "id": "namazso.PawnIO"
+      }
+    },
+    {
+      "id": "reboot-pending",
+      "label": "No restart pending",
+      "check": {
+        "type": "reboot-pending"
+      }
+    }
+  ]
+}
