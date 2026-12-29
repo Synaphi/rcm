@@ -1,0 +1,71 @@
+<!doctype html>
+<!-- docs/images/banner.png is this page in headless Edge or Chrome, 1280x600 at scale 2. -->
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1280px; height: 600px; overflow: hidden; }
+body {
+  font-family: "Segoe UI Variable Display", "Segoe UI", Inter, system-ui, sans-serif;
+  color: #f3f0ff;
+  background: radial-gradient(900px 520px at 78% 40%, #2a1f4d 0%, #17122a 55%, #0f0c1c 100%);
+  position: relative;
+}
+.dots {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255,255,255,.06) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+.left { position: absolute; left: 84px; top: 96px; width: 500px; }
+.eyebrow {
+  display: inline-flex;
+  font-size: 15px;
+  font-weight: 600;
+  color: #c4b5fd;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  background: rgba(124,58,237,.16);
+  border: 1px solid rgba(167,139,250,.35);
+  border-radius: 999px;
+  padding: 6px 14px;
+}
+h1 { font-size: 78px; line-height: .98; font-weight: 800; letter-spacing: -.03em; margin-top: 22px; }
+h1 span { color: #a78bfa; }
+.tag { margin-top: 26px; font-size: 24px; line-height: 1.35; color: #d6d0ea; font-weight: 500; }
+.tag b { color: #fff; font-weight: 700; }
+.by {
+  position: absolute;
+  left: 84px;
+  bottom: 28px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #bdb4d8;
+  font-size: 18px;
+}
+.by img { height: 78px; }
+.window {
+  position: absolute;
+  right: 60px;
+  top: 116px;
+  width: 624px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 30px 80px rgba(0,0,0,.6), 0 0 0 1px rgba(167,139,250,.3);
+}
+.window img { display: block; width: 100%; }
+</style>
+</head>
+<body>
+<div class="dots"></div>
+<div class="left">
+  <div class="eyebrow">Windows app</div>
+  <h1>Ray Cluster<br><span>Manager</span></h1>
+  <div class="tag">All your PCs in <b>one small window</b>.<br>One click to Remote Desktop.</div>
+</div>
+<div class="by"><span>by</span><img src="synaphi-lockup-white.svg" alt="Synaphi"></div>
+<div class="window"><img src="images/main.png" alt=""></div>
+</body>
+</html>

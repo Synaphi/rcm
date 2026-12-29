@@ -1,10 +1,10 @@
+![Synaphi의 Ray Cluster Manager: 내 PC들을 작은 창 하나에서 보고 클릭 한 번으로 원격 접속](docs/images/banner.png)
+
 # RCM (Ray Cluster Manager)
 
 **내 Windows PC들이 얼마나 뜨겁고, 바쁘고, 찼는지 작은 창 하나에서 보고, 클릭 한 번으로 원격 접속합니다.**
 
 [다운로드](https://github.com/Synaphi/rcm/releases/latest) · [설치](#설치) · [화면 읽는 법](#화면-읽는-법) · [안전한가요?](#안전한가요) · [English](README.md)
-
-![RCM 메인 창: 예시 PC 6대의 사용률, 온도, 메모리, 디스크, 전력, 응답 시간, 네트워크](docs/images/main.png)
 
 *그림에 나오는 PC 이름, 주소, 수치는 모두 지어낸 것입니다.*
 

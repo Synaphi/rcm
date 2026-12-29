@@ -1,10 +1,10 @@
+![Ray Cluster Manager by Synaphi: all your PCs in one small window, one click to Remote Desktop](docs/images/banner.png)
+
 # RCM (Ray Cluster Manager)
 
 **All your Windows PCs in one small window: how hot, how busy, how full, and one click to Remote Desktop.**
 
 [Download](https://github.com/Synaphi/rcm/releases/latest) · [Install](#install) · [How to read the window](#how-to-read-the-window) · [Is it safe?](#is-it-safe) · [한국어](README.ko.md)
-
-![RCM main window with six example PCs: load, temperature, memory, disk, power, ping and network](docs/images/main.png)
 
 *Every name, address and reading in the pictures is made up.*
 
